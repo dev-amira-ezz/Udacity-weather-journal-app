@@ -1,4 +1,4 @@
-<Udacity front-end web developer landing page project>
+<Udacity front-end web developer weather journal app project>
 Copyright (C) <2021> <Udacity>
 
 This program is free software: you can redistribute it and/or modify
